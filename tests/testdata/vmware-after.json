@@ -1,0 +1,6 @@
+{
+  "memlimit": "4294967295 MB",
+  "memres": "20480 MB",
+  "balloon": "0 MB",
+  "swap": "0 MB"
+}

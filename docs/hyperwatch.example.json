@@ -1,0 +1,15 @@
+{
+  "interval": "30s",
+  "command_timeout": "2s",
+  "thresholds": {
+    "balloon_warning_percent": 10,
+    "balloon_critical_percent": 30,
+    "guest_warning_percent": 85,
+    "guest_critical_percent": 95,
+    "swap_warning_mib": 1,
+    "swap_critical_mib": 512
+  },
+  "log_format": "json",
+  "rotate_bytes": 5242880,
+  "keep": 5
+}
