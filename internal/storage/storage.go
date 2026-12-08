@@ -125,7 +125,7 @@ func (w *Writer) Append(entry Entry) error {
 	if size == 0 && w.store.Format == "csv" {
 		row = append([]byte(csvHeader+"\n"), row...)
 	}
-	if n, err := w.file.Write(row); err != nil || n != len(row) {
+	if n, err := w.file.WriteAt(row, size); err != nil || n != len(row) {
 		if err == nil {
 			err = io.ErrShortWrite
 		}
@@ -172,7 +172,7 @@ func segment(base string, index int) string {
 // Remove a crash-truncated final row before appending. Valid rows are bounded.
 // Open files afresh after rotation for Windows rename compatibility.
 func openSegment(path string) (*os.File, error) {
-	f, err := os.OpenFile(path, os.O_CREATE|os.O_RDWR|os.O_APPEND, 0600)
+	f, err := os.OpenFile(path, os.O_CREATE|os.O_RDWR, 0600)
 	if err != nil {
 		return nil, err
 	}
