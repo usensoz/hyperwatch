@@ -81,3 +81,7 @@ The build uses **Go 1.20.14**. That toolchain is outside upstream security suppo
 Hosted release assets include `SHA256SUMS.txt`. Compare the archive's digest with the listed value using `sha256sum` on Linux or `certutil -hashfile <archive> SHA256` on Windows Server 2012 R2.
 
 MIT © 2026 [Umut Şensöz](https://zelrah.dev)
+
+## Support
+
+If you find my work useful, you can support the continued development of this project on [Buy Me a Coffee](https://buymeacoffee.com/usensoz).
